@@ -32,7 +32,7 @@ pip install -r requirements.txt
 
 ### Data
 
-Place `train.txt`, `valid.txt`, and `test.txt` in `data/<dataset>/`. Each line contains `user_id item_id` or `user_id item_id rating`. For rated data, LiSA keeps interactions with ratings of 4 or higher.
+The five benchmark datasets are included in [data/](data/). For a new dataset, place `train.txt`, `valid.txt`, and `test.txt` in `data/<dataset>/`. Each line contains `user_id item_id` or `user_id item_id rating`. For rated data, LiSA keeps interactions with ratings of 4 or higher.
 
 ### Usage
 
@@ -42,7 +42,7 @@ Train and evaluate LiSA on Amazon-Music from the repository root.
 python -u code/main.py --data=Amazon-Music
 ```
 
-Set `--data` to any dataset folder name. And, you can override either value independently.
+Use `--data` to select a dataset. You can override `--alpha` and `--beta` independently.
 
 ```bash
 python -u code/main.py --data=Amazon-Music --alpha=0.5 --beta=0.9
